@@ -1,0 +1,22 @@
+{
+    "total_emails": 47,
+    "category_accuracy": 72.34,
+    "subcategory_accuracy": 42.55,
+    "average_response_time_seconds": 8.66,
+    "valid_verdict_rate": 97.87,
+    "manual_review_rate": 2.13,
+    "macro_f1_score": 0.7261,
+    "weighted_f1_score": 0.7299,
+    "recorded_tool_selections": 47,
+    "unrecorded_tool_selections": 0,
+    "model_requested_count": 35,
+    "model_tool_selection_success_rate": 74.47,
+    "deterministic_fallback_count": 12,
+    "deterministic_fallback_rate": 25.53,
+    "hybrid_selection_rate": 74.47,
+    "average_classification_attempts": 1.02,
+    "accuracy_by_source": {
+        "real": 65.0,
+        "synthetic": 77.78
+    }
+}

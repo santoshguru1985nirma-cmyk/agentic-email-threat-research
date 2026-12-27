@@ -1,0 +1,55 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated database
+chroma_db/
+
+chroma_db_demo/
+
+# Logs
+logs/
+*.log
+
+# Local backups
+backup_before_langgraph/
+*_backup.py
+app_before_workflow_ui.py
+requirements_backup.txt
+
+# Private or unreviewed email data
+data/raw/
+data/processed/
+data/evaluation/real_test_emails.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Original datasets and sensitive reports
+SpamAssasin.csv
+SpamAssassin.csv
+data/evaluation/evaluation_results.csv
+data/evaluation/evaluation_results_agentic.csv
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Private email files
+*.eml
+*.msg
+
+# Allow synthetic demonstration emails
+!data/demo/sample_emails/*.eml

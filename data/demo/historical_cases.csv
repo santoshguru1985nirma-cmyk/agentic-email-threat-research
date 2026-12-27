@@ -1,0 +1,13 @@
+email_id,subject,body,category,subcategory,analyst_reason,source,review_status
+DEMO_KB_001,Shared project document,A document notification claims to share a file through an unfamiliar domain.,Phishing,Fileshare,Unverified file-sharing notification.,Synthetic Demo,verified
+DEMO_KB_002,Account password verification,The sender claims an account is locked and requests password verification.,Phishing,Password Reset,Credential-related request with urgency.,Synthetic Demo,verified
+DEMO_KB_003,Updated payment instructions,A purported supplier requests payment using changed bank details.,Phishing,Invoice Themed Fraud,Unverified change in payment instructions.,Synthetic Demo,verified
+DEMO_KB_004,Delivery confirmation required,An unexpected delivery notification requests additional personal information.,Phishing,Shipping Fraud,Unexpected shipping-themed request.,Synthetic Demo,verified
+DEMO_KB_005,Business income opportunity,Unsolicited advertisement promising unrealistic income with minimal effort.,Spam,Moneymaking,Unsolicited financial promotion.,Synthetic Demo,verified
+DEMO_KB_006,Special medicine offers,Unrequested advertisement for discounted medical products.,Spam,Meds,Unsolicited medicine promotion.,Synthetic Demo,verified
+DEMO_KB_007,Marketing services proposal,Unrequested bulk marketing message offering business promotion services.,Spam,B2B,Unsolicited commercial outreach.,Synthetic Demo,verified
+DEMO_KB_008,Unexpected prize notification,A message claims the recipient has won a prize but requests an advance fee.,Spam,Advance Fee Fraud,Unexpected prize and advance-fee request.,Synthetic Demo,verified
+DEMO_KB_009,Quarterly planning schedule,Please review the quarterly planning schedule before our discussion.,Legitimate,Business Communication,Routine business communication.,Synthetic Demo,verified
+DEMO_KB_010,Maintenance completed,The scheduled system maintenance has been completed successfully.,Legitimate,Notification,Routine informational notification.,Synthetic Demo,verified
+DEMO_KB_011,Project status report,The project status report has been reviewed during the team discussion.,Legitimate,Business Communication,Normal project-related communication.,Synthetic Demo,verified
+DEMO_KB_012,Meeting reminder,Reminder that the team meeting will take place tomorrow.,Legitimate,Notification,Routine meeting notification.,Synthetic Demo,verified

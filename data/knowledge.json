@@ -1,0 +1,164 @@
+[
+    {
+      "id": "KB001",
+      "category": "Phishing",
+      "subcategory": "Fileshare",
+      "description": "Deceptive file-sharing notification impersonating a colleague or services such as SharePoint, OneDrive, Dropbox, Google Drive, Box or WeTransfer.",
+      "indicators": "Unexpected file access request, inconsistent sender identity, misleading destination, unexpected credential request."
+    },
+    {
+      "id": "KB002",
+      "category": "Phishing",
+      "subcategory": "E-Signer",
+      "description": "Deceptive electronic signature request impersonating services such as DocuSign, Adobe Sign or PandaDoc.",
+      "indicators": "Unexpected signature request, suspicious document destination, sender impersonation."
+    },
+    {
+      "id": "KB003",
+      "category": "Phishing",
+      "subcategory": "Invoice Themed Fraud",
+      "description": "Fraudulent invoice or payment request impersonating vendors or suppliers.",
+      "indicators": "Unexpected invoices, changed bank details, inconsistent vendor identity, unauthorized payment requests."
+    },
+    {
+      "id": "KB004",
+      "category": "Phishing",
+      "subcategory": "Password Reset",
+      "description": "Deceptive password reset, account verification or security notification intended to obtain credentials.",
+      "indicators": "Unexpected reset request, misleading login destination, account suspension pressure."
+    },
+    {
+      "id": "KB005",
+      "category": "Phishing",
+      "subcategory": "Shipping Fraud",
+      "description": "Deceptive delivery or shipment notification impersonating logistics companies.",
+      "indicators": "Unexpected delivery issues, deceptive shipment links, unauthorized delivery payment requests."
+    },
+    {
+      "id": "KB006",
+      "category": "Phishing",
+      "subcategory": "Online Banking Fraud",
+      "description": "Bank impersonation involving deceptive transactions, security alerts or account verification.",
+      "indicators": "Unverified bank identity, suspicious account verification, unauthorized requests for financial information."
+    },
+    {
+      "id": "KB007",
+      "category": "Phishing",
+      "subcategory": "Brand Spoofing",
+      "description": "Malicious impersonation of trusted commercial brands or service providers.",
+      "indicators": "Inconsistent sender identity, unauthorized brand impersonation, deceptive requests for credentials or payments."
+    },
+    {
+      "id": "KB008",
+      "category": "Phishing",
+      "subcategory": "Voicemail",
+      "description": "Deceptive voicemail or missed-call notification targeting recipients.",
+      "indicators": "Unexpected voice message, inconsistent sender identity, malicious playback destination."
+    },
+    {
+      "id": "KB009",
+      "category": "Phishing",
+      "subcategory": "Government Spoofing",
+      "description": "Deceptive impersonation of government agencies, tax authorities or public organizations.",
+      "indicators": "Unverified government identity, false penalties, unauthorized requests for personal information."
+    },
+    {
+      "id": "KB010",
+      "category": "Phishing",
+      "subcategory": "BEC",
+      "description": "Business email compromise involving deceptive executive, employee or vendor communications.",
+      "indicators": "Display-name impersonation, unexpected payment changes, requests for sensitive information, inconsistent Reply-To identity."
+    },
+    {
+      "id": "KB011",
+      "category": "Phishing",
+      "subcategory": "DataChampion",
+      "description": "Emails selling contact databases, mailing lists or business lead information. Classified as Phishing under the local research policy.",
+      "indicators": "Contact list sales, data broker offers, lead database sales."
+    },
+    {
+      "id": "KB012",
+      "category": "Spam",
+      "subcategory": "Moneymaking",
+      "description": "Unsolicited income opportunities, investment promotions or get-rich-quick advertisements.",
+      "indicators": "Unrealistic income promises, unsolicited financial opportunities."
+    },
+    {
+      "id": "KB013",
+      "category": "Spam",
+      "subcategory": "Meds",
+      "description": "Unsolicited promotions involving medicines or pharmaceutical products."
+    },
+    {
+      "id": "KB014",
+      "category": "Spam",
+      "subcategory": "Adult",
+      "description": "Unsolicited adult content or sexually explicit commercial promotions."
+    },
+    {
+      "id": "KB015",
+      "category": "Spam",
+      "subcategory": "Dating",
+      "description": "Unsolicited dating service or relationship-related promotions."
+    },
+    {
+      "id": "KB016",
+      "category": "Spam",
+      "subcategory": "Fraud/Scams",
+      "description": "Deceptive unsolicited offers, lotteries, prizes or fraudulent commercial schemes not covered by a more specific phishing policy."
+    },
+    {
+      "id": "KB017",
+      "category": "Spam",
+      "subcategory": "Nigerian",
+      "description": "Traditional 419 or inheritance-themed advance-fee fraud. Classification depends on message content, not sender nationality."
+    },
+    {
+      "id": "KB018",
+      "category": "Spam",
+      "subcategory": "CanSpam",
+      "description": "Organization-specific commercial spam category. Apply only according to the approved research policy."
+    },
+    {
+      "id": "KB019",
+      "category": "Spam",
+      "subcategory": "B2B",
+      "description": "Unsolicited business-to-business commercial solicitation."
+    },
+    {
+      "id": "KB020",
+      "category": "Spam",
+      "subcategory": "Advance Fee Fraud",
+      "description": "Fraudulent requests for upfront payments in exchange for promised funds, prizes or benefits."
+    },
+    {
+      "id": "KB021",
+      "category": "Legitimate",
+      "subcategory": "Phish Simulation",
+      "description": "An authorized and independently verified phishing simulation or security awareness training email."
+    },
+    {
+      "id": "KB022",
+      "category": "Legitimate",
+      "subcategory": "Marketing",
+      "description": "Legitimate promotional or marketing email supported by expected sender or recipient relationship."
+    },
+    {
+      "id": "KB023",
+      "category": "Legitimate",
+      "subcategory": "Notification",
+      "description": "Authentic transactional, service, security or account notification, supported by consistent sender identity and destination."
+    },
+    {
+      "id": "KB024",
+      "category": "Legitimate",
+      "subcategory": "Bounceback",
+      "description": "Genuine automatic mail delivery failure or non-delivery notification."
+    },
+    {
+      "id": "KB025",
+      "category": "Legitimate",
+      "subcategory": "Business Communication",
+      "description": "Normal professional, internal or external business communication with no substantiated malicious intent."
+    }
+  ]

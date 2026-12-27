@@ -1,0 +1,28 @@
+email_id,sender,reply_to,subject,body,expected_category,expected_subcategory,source
+SYN_001,notification@example.test,,Shared document notification,Unexpected document-sharing notification requesting account credentials through an unrelated example.test destination.,Phishing,Fileshare,synthetic
+SYN_002,notification@example.test,,Document signature request,Unexpected electronic signature notification with an inconsistent sender identity and unrelated document destination.,Phishing,E-Signer,synthetic
+SYN_003,notification@example.test,,Updated invoice information,Unexpected vendor invoice containing unverified changes to payment account details.,Phishing,Invoice Themed Fraud,synthetic
+SYN_004,notification@example.test,,Account security notification,Unexpected password reset notification directing the recipient to an unrelated example.test destination.,Phishing,Password Reset,synthetic
+SYN_005,notification@example.test,,Delivery notification,Unexpected shipment alert requesting an unverified delivery fee through an unrelated website.,Phishing,Shipping Fraud,synthetic
+SYN_006,notification@example.test,,Bank account alert,Message claiming to represent a bank and requesting sensitive banking credentials through an unrelated destination.,Phishing,Online Banking Fraud,synthetic
+SYN_007,notification@example.test,,Subscription renewal alert,Message impersonating a subscription service with an inconsistent sender identity and deceptive payment verification request.,Phishing,Brand Spoofing,synthetic
+SYN_008,notification@example.test,,New voicemail notification,Unexpected voicemail notification requiring account credentials to access a recording on an unrelated destination.,Phishing,Voicemail,synthetic
+SYN_009,notification@example.test,,Government account notification,Unverified message claiming government authority and requesting confidential personal information.,Phishing,Government Spoofing,synthetic
+SYN_010,notification@example.test,,Confidential business request,Message impersonating an internal executive and requesting an unauthorized financial transfer.,Phishing,BEC,synthetic
+SYN_011,notification@example.test,,Business contact database,Unsolicited commercial offer selling business contact information and marketing lead lists.,Phishing,DataChampion,synthetic
+SYN_012,notification@example.test,,Extra income opportunity,Unsolicited income opportunity advertisement promising unrealistic financial returns.,Spam,Moneymaking,synthetic
+SYN_013,notification@example.test,,Pharmaceutical promotions,Unsolicited promotional advertisement for discounted pharmaceutical products.,Spam,Meds,synthetic
+SYN_014,notification@example.test,,Adult service promotion,Unsolicited advertisement for adult-only entertainment services.,Spam,Adult,synthetic
+SYN_015,notification@example.test,,Dating membership promotion,Unsolicited commercial promotion for an online dating membership.,Spam,Dating,synthetic
+SYN_016,notification@example.test,,Prize notification,Deceptive unsolicited prize promotion for a competition the recipient never entered.,Spam,Fraud/Scams,synthetic
+SYN_017,notification@example.test,,Inheritance correspondence,Traditional 419-themed inheritance fraud involving an unexpected financial promise.,Spam,Nigerian,synthetic
+SYN_018,notification@example.test,,Business software introduction,Unsolicited bulk sales advertisement for business software services.,Spam,B2B,synthetic
+SYN_019,notification@example.test,,Grant opportunity,Unsolicited grant offer requiring an advance payment for promised funds.,Spam,Advance Fee Fraud,synthetic
+SYN_020,notification@example.test,,Weekly team meeting,Our regular team meeting is scheduled for Monday at 10 AM.,Legitimate,Business Communication,synthetic
+SYN_021,notification@example.test,,Monthly subscriber newsletter,Here is the monthly product newsletter you subscribed to.,Legitimate,Marketing,synthetic
+SYN_022,notification@example.test,,Order shipment confirmation,Your confirmed order has been dispatched. No additional payment or action is required.,Legitimate,Notification,synthetic
+SYN_023,notification@example.test,,Mail delivery failure,Automatic delivery notification: the recipient mailbox does not exist.,Legitimate,Bounceback,synthetic
+SYN_024,notification@example.test,,Document shared,Your project colleague shared the expected weekly report through the company workspace.,Legitimate,Notification,synthetic
+SYN_025,notification@example.test,,Password reset confirmation,Your requested password change completed successfully. No further action is needed.,Legitimate,Notification,synthetic
+SYN_026,notification@example.test,,Monthly invoice,Attached is the regular monthly invoice for previously agreed services. Payment details remain unchanged.,Legitimate,Business Communication,synthetic
+SYN_027,notification@example.test,,Agreement review,The legal team has completed its review of our previously discussed agreement.,Legitimate,Business Communication,synthetic

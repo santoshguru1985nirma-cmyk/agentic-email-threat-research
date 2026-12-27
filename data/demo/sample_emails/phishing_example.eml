@@ -1,0 +1,10 @@
+From: notice@example.com
+Reply-To: contact@example.net
+To: recipient@example.com
+Subject: Document review request
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+An unexpected document-access request has been received. Test link: https://f=
+iles.example.invalid/review

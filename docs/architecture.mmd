@@ -1,0 +1,24 @@
+flowchart TD
+    A[Email Input] --> B[Streamlit Dashboard]
+    B --> C[LangGraph Agent]
+    C --> D[Email Preprocessing]
+    D --> E[RAG Retrieval]
+    E <--> F[(Historical Email Research)]
+    E <--> G[(Research Knowledge Base)]
+    E --> H[MCP Investigation]
+    H <--> I[LLM Tool Selection]
+    H --> J[Sender Analysis]
+    H --> K[URL Extraction]
+    H --> L[URL Analysis]
+    H --> M[LLM Classification]
+    N[System Prompt and Research Skill] --> M
+    O[Ollama Qwen2.5 3B] <--> M
+    M --> P[Structured Output Validation]
+    P --> Q{Valid Verdict?}
+    Q -->|Yes| R[Final Verdict]
+    Q -->|No| S{Retry Available?}
+    S -->|Yes| M
+    S -->|No| T[Manual Review]
+    D -. Invalid input .-> T
+    R --> U[Investigation Report]
+    T --> U
